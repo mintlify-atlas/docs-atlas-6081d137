@@ -1,0 +1,53 @@
+---
+title: "Character Design Prompts for GPT-Image-2"
+description: "Explore GPT-Image-2 prompts for anime, chibi, gal-game, and official-style character reference sheets with 3-view diagrams and color palettes."
+---
+
+GPT-Image-2 excels at producing structured, publication-ready character reference sheets — the kind of material that typically requires hours of manual illustration work. Feed it a reference image and a well-structured prompt, and it can output front/side/back three-view diagrams, expression variation sheets, color palette cards, and even full visual-novel introduction pages, all in a single generation.
+
+<CardGroup cols={2}>
+  <Card title="Character design cases" icon="person" href="/prompts/character-cases">
+    Five community prompts with full prompt text and technique breakdowns.
+  </Card>
+  <Card title="Portrait & photography" icon="camera" href="/prompts/portrait-overview">
+    Cinematic, editorial, and atmospheric portrait prompts.
+  </Card>
+  <Card title="Poster & illustration" icon="palette" href="/prompts/poster-overview">
+    City posters, travel art, and watercolor illustrations.
+  </Card>
+  <Card title="UI & mockups" icon="desktop" href="/prompts/ui-overview">
+    App UI generation, social media screenshots, and interface design.
+  </Card>
+</CardGroup>
+
+## Output types
+
+The character design prompts in this collection cover five distinct output formats. Understanding what each format produces helps you choose the right prompt template for your project.
+
+### 3-view character reference sheets
+
+A 3-view sheet (front, side, back) is the standard output for game and animation character design. These prompts ask the model to arrange all three angles on a single white-background canvas with an organized, diagrammatic layout. Cases 2 and 5 in this collection both target this format.
+
+### Expression variation sheets
+
+Alongside the 3-view diagram, several prompts request a separate row or panel of facial expression variations — neutral, happy, surprised, and so on. This is especially useful when building assets for visual novels or games where the character sprite needs multiple emotional states.
+
+### Color palette cards
+
+Most of the reference sheet prompts in this collection include an explicit request for a color palette swatch. Adding a palette instruction ensures the model documents the character's canonical colors in the same output, keeping design assets consistent across multiple generations.
+
+### Visual novel / gal-game style pages
+
+Cases 3 and 4 target a different format entirely: the character introduction page familiar from Japanese visual novel (bishōjo / gal-game) titles. These pages combine a full standing illustration, a chibi version, a self-introduction text block, and character stats such as name, image color, height, and weight — all laid out as if it were a real game website.
+
+### Chibi character designs
+
+Chibi (super-deformed) versions of a character are a recurring element in the gal-game pages and also appear as standalone outputs. The prompts that produce chibis work best when a reference illustration of the full-height character is attached.
+
+<Tip>
+  Attach a reference image whenever you use these prompts. GPT-Image-2 uses the reference to transfer the character's specific appearance — hair color, costume details, facial features — into the target format. Without a reference, the model generates a generic character that may not match your design.
+</Tip>
+
+<Note>
+  Aspect ratio matters for character output types. Use **16:9** for reference sheets (front/side/back diagrams, expression sheets, color palettes) so there is enough horizontal space for all panels. Use a **portrait ratio** (e.g., 9:16 or 2:3) for visual novel character introduction pages, which are designed to fill a vertical screen.
+</Note>

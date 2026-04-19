@@ -1,0 +1,100 @@
+---
+title: "Creative experiments and advanced techniques"
+description: "Community-discovered GPT-Image-2 techniques: reference frame directing, iterative prompt tuning, multi-tool pipelines, and text rendering breakthroughs."
+---
+
+These experiments showcase GPT-Image-2's advanced capabilities as discovered by community creators during the launch period. Beyond standard prompting, creators found that GPT-Image-2 responds exceptionally well to structured direction — including annotated reference frames, iterative refinement workflows, and chained tool pipelines. The cases below document the most significant technique discoveries shared publicly on X/Twitter.
+
+<Tip>
+  The reference frame directing technique (Cases 2 and 3) unlocks what creators described as "10x more context and near-total control in one shot." Instead of describing a scene in words alone, annotate actions and camera moves directly on a reference image before passing it to GPT-Image-2.
+</Tip>
+
+## Techniques
+
+<AccordionGroup>
+  <Accordion title="1. Reference Frame Directing (Cases 2 & 3)">
+    Discovered independently by @samifox_ai and @HuliJason, this technique treats GPT-Image-2 less like an image generator and more like a director. Rather than writing a text description of a scene, you mark up a reference frame with intended actions, camera angles, and motion cues — then pass the annotated frame as input context.
+
+    Both creators used the same description:
+
+    ```text
+    I'm honestly blown away. GPT IMAGE 2 doesn't "prompt" scenes, it directs them.
+    Mark actions and camera moves right on a reference frame → 10x more context and near-total control in one shot #gptimage2 #seedance2
+    ```
+
+    **Sources:** [@samifox_ai](https://x.com/samifox_ai/status/2044898023159853100) · [@HuliJason](https://x.com/HuliJason/status/2044894209673490495)
+  </Accordion>
+
+  <Accordion title="2. Iterative Prompt Tuning (Case 13)">
+    @kotsu_kotsu_san shared a practical workflow for getting consistently strong outputs: resist the urge to craft a perfect prompt upfront. Instead, run the same subject with slight variations across iterations, and treat each run as a calibration step. The "hit" emerges after a few rounds of small adjustments.
+
+    ```text
+    4.そのプロンプトで Arena AI と ChatGPT を回す
+    5.日本語精度とビジュアルがどちらも強いものが出たら当たり
+
+    コツは、1発で決めにいかないことです。
+    同じ題材を少しずつずらして回すと、急に当たりが出ます。
+    #AIart #GPT
+    ```
+
+    The workflow involves running prompts through both Arena AI and ChatGPT, then selecting outputs where Japanese language accuracy and visual quality both peak simultaneously.
+
+    **Source:** [@kotsu_kotsu_san](https://x.com/kotsu_kotsu_san/status/2045377402466107398)
+  </Accordion>
+
+  <Accordion title="3. SeeDance 2.0 + GPT-Image-2 Pipeline (Case 21)">
+    @CEs7J0Mfn8x37k5 explored combining SeeDance 2.0 video generation with GPT-Image-2 for static reference frames. The experiment revealed that a single static image is often insufficient background context for SeeDance — passing multiple images or video-derived frames as background leads to more natural scene composition.
+
+    ```text
+    適当でも成立
+    ・低Quality動画でも自然に補完
+    ・ただし建物のグリッド残り＝背景情報不足
+
+    → 静止画1枚じゃ足りない
+    → 背景は"複数 or 動画で持たせる"が正解
+
+    GPTimage2との組み合わせがかなり良さそうで楽しみ。
+    ```
+
+    **Source:** [@CEs7J0Mfn8x37k5](https://x.com/CEs7J0Mfn8x37k5/status/2044386564491632823)
+  </Accordion>
+
+  <Accordion title="4. Image Generation Agent via Claude Code (Case 15)">
+    @old_pgmrs_will prototyped an image generation agent driven by Claude Code, calling GPT-Image-2 as the rendering backend. The experiment explored wrapping the model in an agentic skill layer — suggesting this approach could be formalized as a reusable Claude Code skill.
+
+    ```text
+    生成エージェントを Claude Code で試作
+    Skills化するか
+    ```
+
+    **Source:** [@old_pgmrs_will](https://x.com/old_pgmrs_will/status/2044808935228715118)
+  </Accordion>
+
+  <Accordion title="5. duct-tape-1 Text Rendering (Case 17)">
+    @kawai_design discovered a model variant referred to as "duct-tape-1" while stress-testing the API. This variant exhibited noticeably improved in-image text rendering quality and distinctive layout behavior compared to the standard GPT-Image-2 response. The tester described it as uniquely characterized by text drawing precision and compositional originality.
+
+    ```text
+    を試し続けたらGPT Image 2だと噂される「duct-tape-1」が登場しました。文字の描画とレイアウトのユニークさが特徴だと感じます。
+
+    これをデフォルトで使えるとなると...
+    たくさん実験したくてウズウズします。
+    ```
+
+    **Source:** [@kawai_design](https://x.com/kawai_design/status/2044739028420079840)
+  </Accordion>
+
+  <Accordion title="6. Whiteboard Drawing (Case 20)">
+    @jrpj2010 tested GPT-Image-2's ability to replicate the style of handwritten whiteboard lecture notes — a task that requires understanding informal layout, non-uniform handwriting, and diagram composition simultaneously. The tester noted the output surpassed the quality of their own YouTube lecture boards.
+
+    ```text
+    もこのレベル📷
+    やべ〜
+    いよいよ当人のYoutube板書レベルに・・・いや超えてね！？
+
+    1.5年前はこのレベルで発狂してたかと思うと感慨深い・・・
+    →
+    ```
+
+    **Source:** [@jrpj2010](https://x.com/jrpj2010/status/2044817134761767306)
+  </Accordion>
+</AccordionGroup>

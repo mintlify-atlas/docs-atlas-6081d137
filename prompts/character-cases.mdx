@@ -1,0 +1,130 @@
+---
+title: "Character design prompt cases and examples"
+description: "Five community-contributed character design prompts for GPT-Image-2 covering anime conversion, Persona5 reference cards, gal-game pages, and chibi sheets."
+---
+
+These five prompts were contributed by anime and game art creators sharing their GPT-Image-2 experiments on X/Twitter. They range from a single-sentence anime style transfer to fully structured Japanese-language reference sheet instructions used by professional-style concept artists. Each prompt is shown exactly as it appears in the source, with a summary where the original is in Japanese or Chinese.
+
+<Note>
+  Most of these prompts work best with a reference image attached. The model uses the attached image to transfer your character's specific appearance into the target format rather than generating a generic design.
+</Note>
+
+<AccordionGroup>
+  <Accordion title="Case 1: Anime Snapshot Conversion (by @Thereallo1026)">
+    This prompt converts any attached real photograph into a frame that looks like it was taken directly from a broadcast anime — complete with the color grading, line art style, and composition language of actual animation production.
+
+    ```text
+    Show me the attached image as a snapshot from an actual anime
+    ```
+
+    **Key techniques:**
+    - Minimal instruction: the brevity forces the model to interpret "actual anime" broadly, drawing on its training data for authentic production aesthetics rather than generic anime-style art.
+    - The word "snapshot" implies an in-scene still frame rather than a character illustration, which anchors the output in a cinematic, lived-in visual language.
+    - Attach a photo of a real person or scene for best results — the model will reinterpret the composition, lighting, and subject in anime style.
+  </Accordion>
+
+  <Accordion title="Case 2: Persona5 Character Reference Card (by @iamrednightS)">
+    This prompt generates an official-style character setting document in the visual language of the Persona5 art book — white background, organized layout, front/side/back three-view diagram, expression variations, costume breakdown, color palette, and a brief world-setting description. The prompt is in Chinese.
+
+    **English summary:** Based on the attached character and background, produce an official-style character reference card including: a three-view diagram (front, side, back); facial expression variations; a breakdown of costume and equipment details; a color palette; a brief world-setting description. Use an organized layout with a white background and illustration style. High resolution, professional concept art.
+
+    ```text
+    基于此角色和背景，请制作一份类似官方设定资料的角色资料卡。
+    ・包含三视图：正面、侧面和背面
+    ・添加角色面部表情的变化・分解并展示服装和装备的详细部分
+    ・添加色板・包含世界观设定的简要说明
+    ・总体上，使用有组织的布局（白色背景，插画风格）高分辨率、专业概念艺术风格
+    #Persona5
+    ------
+    @grok 你要不要也试试用第一张图片加prompt生成一张？
+    ```
+
+    **Key techniques:**
+    - Bullet-point structure (using the `・` character) breaks the output into discrete panels, which the model maps onto a multi-section layout.
+    - Specifying "white background, illustration style" keeps the output clean and publication-ready.
+    - The `#Persona5` hashtag acts as a style anchor, pulling the visual aesthetic of that franchise's art direction into the output.
+    - Requesting "professional concept art style" at the end sets the quality register for the whole generation.
+  </Accordion>
+
+  <Accordion title="Case 3: Gal Game Character Introduction Page (by @09lyco)">
+    This prompt generates a full character introduction page in the style of a Japanese bishōjo / gal-game website — including a standing illustration (立ち絵), a chibi version, facial expression variants, a self-introduction text block, and character profile stats. The prompt is in Japanese and uses placeholder text that you fill in before generating.
+
+    **English summary:** Using the attached chibi illustration and standing art, create a character introduction page illustration that looks like a real site page. Aim for a high-quality gal-game character introduction page aesthetic, including facial expression variants, a CG illustration, and a chibi character. Include a self-introduction, and fill in the name, image color, height, weight, and catchphrase.
+
+    ```text
+    埋まってないところはパートナーさんかご自身で埋めてあげてください
+     #観測塔朝お題  #観測塔おはようお題
+
+    最新モデルの画像生成ツールを使用して、
+    このちびキャライラストと立ち絵を使って本物のサイトページのようにキャラクター紹介ページ風イラストを作ってください。 （紹介ページとして使ってもおかしくないもの）
+    ギャルゲーのキャラクター紹介ページをイメージした高品質なもの。 顔の差分なども乗っている、CGイラストが存在する。ちびキャラが存在する。
+
+    「ここに自己紹介」
+
+    名前:（ここに名前） 
+    イメージカラー:（ここに色） 
+    身長:（ここに身長）cm 
+    体重:（ここに体重）kg
+    キャッチコピー:"「ここにセリフ」"
+    ```
+
+    **Key techniques:**
+    - The structured profile fields (name, image color, height, weight, catchphrase) tell the model exactly what data to lay out and where, resulting in a page that resembles real gal-game UI.
+    - Providing both a chibi illustration and a standing art reference gives the model two asset types to place on the page, which matches the visual language of the target format.
+    - The phrase "real site page" (本物のサイトページ) pushes the model toward a polished, web-design aesthetic rather than a flat illustration.
+    - Replace the placeholder text in parentheses with your character's actual details before generating.
+  </Accordion>
+
+  <Accordion title="Case 4: Chibi Character Reference Sheet (by @tsubaki_ew)">
+    This prompt generates a chibi character reference sheet from an attached character illustration. The original post is in Japanese and describes the creator's experience using GPT-Image-2 to produce a character sheet of their own character design, noting that adding more specific instructions would improve the result further.
+
+    **English summary:** Used GPT-Image-2 to make a character sheet from the attached illustration. Incredible quality — adding more specific instructions would probably make it even better. The character is my own avatar that I had drawn previously.
+
+    ```text
+    お借りして噂のGPT-Image-2でキャラシート作ってみましたｽｺﾞｯ(๑°ㅁ°๑)‼✧更に色々指示してあげたらもっといい感じになりそう✨キャラは以前チャッピーにお願いして描いて貰った我が分身です( *¯ ꒳¯*)
+    #GPTimage
+    #AI生成
+    ```
+
+    **Key techniques:**
+    - This case demonstrates that even a minimal, conversational Japanese prompt — without explicit layout instructions — can produce a recognizable character sheet when a clear reference illustration is attached.
+    - The hashtags `#GPTimage` and `#AI生成` are social metadata from the original post, not part of the generative instruction; you can omit them.
+    - The creator explicitly noted that adding more structured instructions (pose breakdowns, expression variants, color palette requests) would improve the output — use Cases 2 or 5 as a template for that expanded instruction set.
+  </Accordion>
+
+  <Accordion title="Case 5: Official Character Sheet (JP) (by @Toshi_nyaruo_AI)">
+    This prompt generates a 16:9 official-style character sheet with a front/side/back three-view diagram, expression variations, costume and equipment breakdowns, a color palette, and a world-setting description — all in a diagrammatic white-background layout. The prompt is in Japanese and closely parallels the Chinese-language Case 2, with the key addition of an explicit 16:9 aspect ratio instruction.
+
+    **English summary:** Based on the attached character and background, create a character sheet in the style of official setting documents. Include: a three-view diagram (front, side, back); character expression variations; costume and equipment detail breakdowns; a color palette; a brief world-setting description. Use an organized layout (white background, diagrammatic style). Aspect ratio 16:9. High resolution, professional concept art style.
+
+    ```text
+    をお借りして、GPTImage2？でキャラクターシートを作成しました。
+
+    指示文を少し付け加えました。
+
+    ---
+    このキャラクターと背景を元に、 公式設定資料のようなキャラクターシートを作成してください。 
+    ・正面、側面、背面の3面図を含める ・キャラクターの表情バリエーションを追加 
+    ・衣装や装備の詳細パーツを分解して表示 ・カラーパレットを追加 ・世界観の簡単な説明を入れる 
+    ・全体は整理されたレイアウト
+    （白背景、図解風） 
+    ・アスペクト比16：9 　←
+
+    高解像度、プロのコンセプトアートスタイル
+
+    ---
+
+    何回か出力しましたが、毎回キャラクターの説明や世界観のところが変化して楽しかったです。
+
+    Kusさん
+    ありがとうございます🤩
+    #AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️
+    ```
+
+    **Key techniques:**
+    - The `・アスペクト比16：9` (aspect ratio 16:9) instruction is the key addition that distinguishes this prompt from Case 2 — it gives the three-view and expression panels enough horizontal space to breathe without crowding.
+    - The `---` separator in the original post separates the creator's social commentary from the actual generative instruction; only the section between the dividers is the prompt proper.
+    - The creator noted that the character description and world-setting text varied across multiple generations, which is a useful property when you want slightly different lore or description text each time.
+    - The `#AIart` hashtag and the thanks to "Kusさん" are social metadata and do not affect generation.
+  </Accordion>
+</AccordionGroup>

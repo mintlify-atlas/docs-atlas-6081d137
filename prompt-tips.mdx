@@ -1,0 +1,147 @@
+---
+title: "Prompt writing tips for GPT-Image-2"
+description: "Practical GPT-Image-2 prompting techniques drawn from real community examples: camera specs, lighting, subject detail, style tags, and negative prompts."
+---
+
+The difference between a mediocre output and a striking one almost always comes down to how the prompt is written. GPT-Image-2 responds well to precise, layered descriptions — specificity in lighting, subject features, camera style, and what to avoid all compound to produce more consistent, higher-quality results. The tips below are drawn directly from the most effective prompts in this gallery.
+
+<AccordionGroup>
+  <Accordion title="Camera & film specifications">
+    Naming a specific film format, lens type, or camera style grounds the output in a recognizable aesthetic and constrains the model's creative range in useful ways.
+
+    Common patterns from the gallery:
+
+    ```text
+    35mm film photography with harsh convenience store fluorescent lighting mixed with colorful neon signs from outside, authentic film grain, high contrast, slight color cast, cinematic street editorial style
+    ```
+
+    ```text
+    35mm color film photography with harsh direct on-camera flash, specular highlights on skin and clothing, strong catchlights in eyes, high contrast flash illumination, authentic film grain and color shift
+    ```
+
+    ```text
+    35mm lens, sharp focus on the subject in the mirror, depth of field with a beautifully blurred background (bokeh). Photorealistic, 8K, high resolution
+    ```
+
+    Key terms to try: `35mm film`, `on-camera flash`, `specular highlights`, `film grain`, `color shift`, `bokeh`, `depth of field`, `high contrast`.
+  </Accordion>
+
+  <Accordion title="Lighting descriptions">
+    Lighting is one of the most powerful variables in portrait and photography prompts. Naming the light source, its quality (harsh vs. soft), and its color produces dramatically different moods.
+
+    Examples from the gallery:
+
+    ```text
+    soft ambient wooden lantern lighting mixed with gentle natural window light, subtle film grain, gentle color shift, high atmosphere editorial style
+    ```
+
+    ```text
+    harsh convenience store fluorescent lighting mixed with colorful neon signs from outside
+    ```
+
+    ```text
+    Soft natural light (golden hour) streams in from a side window, creating a warm, moody, and cinematic atmosphere
+    ```
+
+    ```text
+    warm wooden interior with paper sliding doors and distant steaming hot spring in soft focus, gentle rim lighting highlighting skin and fabric texture
+    ```
+
+    Useful lighting keywords: `fluorescent`, `neon`, `natural window light`, `golden hour`, `rim lighting`, `gallery light`, `dappled leaf light`, `dramatic gallery spots`.
+  </Accordion>
+
+  <Accordion title="Subject detail">
+    The most detailed prompts in this gallery describe the subject's features, clothing, and pose with high specificity. This reduces ambiguity and gives the model less room to introduce unwanted variation.
+
+    Example from Case 1 (Convenience Store Neon Portrait):
+
+    ```text
+    early 20s sexy Chinese female idol with ultra-realistic delicate refined Chinese features, seductive almond-shaped fox eyes with natural double eyelids, high nose bridge, small sharp V-shaped jawline, flawless porcelain skin with cool ivory undertone and visible specular highlights from fluorescent light, subtle skin texture and micro pores, natural dewy makeup with soft flush on cheeks, glossy natural pink lips slightly parted
+    ```
+
+    Example from Case 5 (Mirror Selfie Bedroom Portrait):
+
+    ```text
+    A stunning 18-year-old Chinese girl with a youthful, pure face and realistic skin texture, sitting on a cozy, slightly messy bed in her bedroom. She is taking a mirror selfie with a smartphone, capturing a natural and intimate moment. Wearing casual gray loungewear and neat white crew socks.
+    ```
+
+    Describe: facial features, skin tone and texture, hair style, clothing (including fit and fabric), pose, hand placement, and gaze direction.
+  </Accordion>
+
+  <Accordion title="Negative prompts">
+    Listing what you do not want prevents the model from defaulting to common artifacts like plastic skin, over-sharpening, watermarks, and text bleed.
+
+    From Case 1 (Convenience Store Neon Portrait):
+
+    ```text
+    no plastic skin, no digital over-sharpening, no airbrushing, no blemishes, no moles, no oily skin, no watermark
+    ```
+
+    From Case 5 (Mirror Selfie Bedroom Portrait):
+
+    ```text
+    Negative Prompts: no extra limbs, no deformed hands, no blur, no noise, no watermark, no text, no cartoon/anime style
+    ```
+
+    Common negative prompts to include: `no watermark`, `no text`, `no plastic skin`, `no digital over-sharpening`, `no airbrushing`, `no extra limbs`, `no deformed hands`, `no cartoon/anime style`.
+  </Accordion>
+
+  <Accordion title="Aspect ratio">
+    Aspect ratio is specified inline at the end of the prompt as a plain text value. GPT-Image-2 respects these ratios when generating images.
+
+    | Ratio | Best for |
+    |-------|----------|
+    | `9:16` | Vertical mobile screenshots, portrait photos, social media stories |
+    | `3:4` | Portrait prints, profile-style photos |
+    | `1:1` | Square social media posts, illustration cards |
+    | `16:9` | Landscape scenes, character reference sheets |
+
+    From Case 1 (Boston Spring 2026 City Poster):
+
+    ```text
+    premium graphic design, 9:16
+    ```
+
+    From Case 5 (Mirror Selfie Bedroom Portrait):
+
+    ```text
+    Aspect Ratio: 3:4
+    ```
+
+    From Case 5 (Official Character Sheet JP):
+
+    ```text
+    アスペクト比16：9
+    ```
+
+    Place the aspect ratio at the very end of the prompt. Do not use a colon with spaces — write `9:16`, not `9 : 16`.
+  </Accordion>
+
+  <Accordion title="Style tags">
+    High-level style tags anchor the overall aesthetic and help the model maintain consistency across the image. They work best when paired with specific technical descriptions rather than used alone.
+
+    Examples from the gallery:
+
+    ```text
+    cinematic street editorial style, intimate medium shot
+    ```
+
+    ```text
+    retro 1950s travel poster style, cinematic composition, high detail, screen print texture, graphic illustration
+    ```
+
+    ```text
+    Luxury Glam Beauty Portrait: ... cinematic lens, symmetrical composition, soft focus, high fashion photography, monochromatic, dewy finish
+    ```
+
+    ```text
+    contemporary and decorative aesthetic
+    ```
+
+    Common style tags: `cinematic`, `editorial`, `vintage`, `minimalist`, `high fashion`, `retro`, `watercolor`, `hand-drawn`, `screen print`, `monochromatic`, `soft focus`, `graphic illustration`.
+  </Accordion>
+</AccordionGroup>
+
+<Tip>
+  Iterative refinement is more effective than writing a perfect prompt on the first try. Start with a working base prompt, generate a result, then add or replace one element at a time — lighting, a style tag, a negative prompt — and regenerate. The tip from community case 13 applies: "the trick is not to go for it in one shot. Run the same subject with small variations and a hit will emerge."
+</Tip>

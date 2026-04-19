@@ -1,0 +1,89 @@
+{
+  "projectType": "general",
+  "projectName": "Awesome GPT-Image-2 Prompts",
+  "projectDescription": "A curated gallery of high-quality GPT-Image-2 prompts and image examples spanning portraits, posters, character sheets, UI mockups, and community experiments.",
+  "theme": "willow",
+  "primaryColor": "#848c8e",
+  "lightColor": "#11161e",
+  "darkColor": "#cfd0d2",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Prompt Gallery",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "prompt-tips"
+            ]
+          },
+          {
+            "group": "Portrait & Photography",
+            "pages": [
+              "prompts/portrait-overview",
+              "prompts/portrait-cases"
+            ]
+          },
+          {
+            "group": "Poster & Illustration",
+            "pages": [
+              "prompts/poster-overview",
+              "prompts/poster-cases"
+            ]
+          },
+          {
+            "group": "Character Design",
+            "pages": [
+              "prompts/character-overview",
+              "prompts/character-cases"
+            ]
+          },
+          {
+            "group": "UI & Mockups",
+            "pages": [
+              "prompts/ui-overview",
+              "prompts/ui-cases"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Community",
+        "groups": [
+          {
+            "group": "Comparisons & Experiments",
+            "pages": [
+              "community/comparisons",
+              "community/experiments"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "community/contribute",
+              "community/credits"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Curated GPT-Image-2 prompt examples across 5 distinct categories",
+    "Side-by-side image output showcases with source prompts",
+    "Community-sourced prompts from X/Twitter creators",
+    "Model comparison examples (GPT-Image-2 vs other models)",
+    "Multi-language README support (11 languages)",
+    "Covers portrait/photography, posters, character design, UI mockups, and experimental cases",
+    "Prompt writing tips and iterative tuning guidance"
+  ],
+  "publicApiSurface": [
+    "Portrait & Photography prompts (cinematic, editorial, cosplay styles)",
+    "Poster & Illustration prompts (city posters, travel art, watercolor, mandala)",
+    "Character Design prompts (anime sheets, chibi, gal-game reference cards)",
+    "UI & Social Media Mockup prompts (app UI, screenshots, social feeds)",
+    "Comparison & Community experiment prompts (model benchmarks, technique demos)"
+  ]
+}

@@ -1,0 +1,46 @@
+---
+title: "Contribute prompts to the gallery"
+description: "How to submit your own GPT-Image-2 prompts and output images to this curated community gallery on GitHub, including requirements and category guidelines."
+---
+
+This gallery grows through community contributions. If you've found a prompt that produces consistently strong or surprising results with GPT-Image-2 — whether it's a portrait technique, a poster layout, a character sheet workflow, or a model comparison — we want to include it. Every case in this repository was shared publicly by a creator, and yours can be too.
+
+<Note>
+  All content in this repository is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). By submitting a pull request, you agree that your contribution will be shared under the same license. Attribution to the original creator is always included.
+</Note>
+
+## How to contribute
+
+<Steps>
+  <Step title="Fork the repository on GitHub">
+    Start by forking the repository at [github.com/EvoLinkAI/awesome-gpt-image-2-prompts](https://github.com/EvoLinkAI/awesome-gpt-image-2-prompts). This gives you your own copy to work from before opening a pull request.
+  </Step>
+
+  <Step title="Add your output image">
+    Add your output image to the appropriate `images/` subfolder. Follow the existing naming convention — for example, `images/comparison_case32/output.jpg`. Use the category prefix that matches your case (`portrait_`, `poster_`, `character_`, `ui_`, or `comparison_`).
+  </Step>
+
+  <Step title="Add your case entry to README.md">
+    Add a new case entry to `README.md` following the existing format. Each entry includes:
+    - A section header with a link to the original X/Twitter post and an `@mention` of the creator
+    - An output image table pointing to your image file
+    - A `**Prompt:**` section with your prompt in a fenced code block
+
+    Look at any existing case in the README to match the exact structure.
+  </Step>
+
+  <Step title="Submit a pull request">
+    Open a pull request from your fork to the main repository. Include a brief description of what makes your prompt case interesting or useful. The maintainers will review and merge it into the appropriate section.
+  </Step>
+</Steps>
+
+## Submission requirements
+
+A strong submission includes all of the following:
+
+- **Clear, reproducible prompt text** — the full prompt as you used it, with no paraphrasing or summarizing
+- **At least one output image** — a real output from GPT-Image-2 using the prompt above
+- **X/Twitter attribution** — if you originally shared the output publicly, link to your post and include your handle
+- **Category fit** — your case should fit one of the five existing categories: Portrait & Photography, Poster & Illustration, Character Design, UI & Social Media Mockups, or Comparison & Community Examples
+
+If your case doesn't fit an existing category cleanly, note that in your pull request and the maintainers will help determine the right placement.

@@ -1,0 +1,68 @@
+---
+title: "Portrait & Photography Prompts for GPT-Image-2"
+description: "Explore how GPT-Image-2 handles portrait generation — from neon-lit street photography to cinematic beauty and vintage film aesthetics."
+---
+
+GPT-Image-2 produces remarkably lifelike portrait photography by responding precisely to camera specs, lighting conditions, and subject description depth. Community creators have discovered that treating the model like a technical photography brief — specifying film stock, focal length, color temperature, and micro-level skin details — yields results that rival studio-grade output. The cases below demonstrate the range of styles possible, from moody convenience-store neon to high-fashion glam.
+
+## Explore portrait cases
+
+<CardGroup cols={2}>
+  <Card title="Portrait case studies" icon="camera" href="/prompts/portrait-cases">
+    Seven community-curated portrait prompts with full text, key techniques, and creator credits.
+  </Card>
+  <Card title="Poster & illustration prompts" icon="image" href="/prompts/poster-overview">
+    City posters, vintage travel art, and illustrated maps — a different creative dimension of GPT-Image-2.
+  </Card>
+  <Card title="Character design prompts" icon="user" href="/prompts/character-overview">
+    Anime snapshots, character reference sheets, and gal-game introduction pages.
+  </Card>
+  <Card title="UI & mockup prompts" icon="desktop" href="/prompts/ui-overview">
+    One-prompt UI generation, social media mockups, and phone screenshot aesthetics.
+  </Card>
+</CardGroup>
+
+## Key techniques for portrait prompts
+
+Across all portrait cases in this collection, four technical patterns appear repeatedly and drive the most photorealistic results.
+
+### Film camera specifications
+
+Anchoring your prompt with a concrete camera format sets the entire rendering pipeline. Creators consistently use `35mm film photography` along with aperture descriptions, focal length, and authentic film artifacts:
+
+- Specify grain level: `authentic film grain`, `subtle film grain`
+- Name color shifts: `slight color cast`, `authentic vintage film color grading`
+- Call out aperture behavior: `depth of field`, `bokeh`, `sharp focus on subject`
+
+### Lighting type and color temperature
+
+Lighting instructions are the single most powerful variable. Rather than generic directions like "bright" or "soft," the best prompts name the fixture and its spectral quality:
+
+- `harsh convenience store fluorescent lighting mixed with colorful neon signs`
+- `soft ambient wooden lantern lighting mixed with gentle natural window light`
+- `harsh direct on-camera flash` with `specular highlights` and `catchlights`
+- `soft natural light (golden hour)` from a specific direction
+
+Mixing two light sources — one cool, one warm — creates compelling contrast and depth.
+
+### Subject physical description depth
+
+Generic prompts produce generic faces. High-performing portrait prompts describe subjects with surgical specificity: eye shape, eyelid structure, jawline geometry, skin undertone, lip texture, and hair behavior. This level of detail gives the model anchors to maintain consistency and realism.
+
+### Negative prompts for realism
+
+Several creators append explicit exclusion clauses to suppress common AI artifacts. Common formulas:
+
+```text
+no plastic skin, no digital over-sharpening, no airbrushing, no blemishes, no moles, no oily skin, no watermark, no text
+```
+
+Negative prompts are especially important when targeting photorealistic skin rendering, where the model can default to over-smoothed or over-sharpened results.
+
+<Tip>
+  The more granular your facial feature description, the more consistent and believable the result. Describe eye shape (almond, round, hooded), eyelid type (monolid, double), nose bridge height, jawline geometry, lip fullness, and skin undertone separately — rather than combining them into a single adjective like "beautiful." Specificity beats superlatives every time.
+</Tip>
+
+<Note>
+  Portrait aspect ratios matter significantly. Use `3:4` for classic head-and-shoulders or three-quarter body shots. Use `9:16` for full-body editorial, social media vertical, or phone-screenshot-style portraits. Appending the ratio directly at the end of your prompt (e.g. `Aspect Ratio: 3:4` or simply `9:16`) reliably enforces the canvas shape.
+</Note>

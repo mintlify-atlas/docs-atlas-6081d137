@@ -1,80 +1,39 @@
 ---
-title: "Quickstart"
-description: "Start building awesome documentation in minutes"
+title: "Get started with GPT-Image-2 prompts"
+description: "Learn how to browse the gallery, copy a community prompt, and generate your first GPT-Image-2 image on Evolink in five minutes or less."
 ---
 
-## Get started in three steps
+This quickstart walks you through finding a prompt in the gallery, running it on Evolink, and iterating to get the output you want. By the end you will have generated your first GPT-Image-2 image and understand the basic workflow for customizing prompts.
 
-Get your documentation site running locally and make your first customization.
+<Steps>
+  <Step title="Open Evolink">
+    Go to [evolink.ai/models](https://evolink.ai/models) and sign in or create a free account. Evolink provides direct access to GPT-Image-2 without requiring a separate OpenAI subscription.
+  </Step>
+  <Step title="Browse a prompt category">
+    Pick a category that matches what you want to create:
 
-### Step 1: Set up your local environment
+    - [Portrait & Photography](/prompts/portrait-overview) — cinematic and editorial portraits
+    - [Poster & Illustration](/prompts/poster-overview) — city posters, travel art, watercolor
+    - [Character Design](/prompts/character-overview) — reference sheets and anime-style pages
+    - [UI & Mockups](/prompts/ui-overview) — app interfaces and social media screenshots
 
-<AccordionGroup>
-  <Accordion icon="copy" title="Clone your docs locally">
-    During the onboarding process, you created a GitHub repository with your docs content if you didn't already have one. You can find a link to this repository in your [dashboard](https://dashboard.mintlify.com).
-    
-    To clone the repository locally so that you can make and preview changes to your docs, follow the [Cloning a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) guide in the GitHub docs.
-  </Accordion>
-  <Accordion icon="rectangle-terminal" title="Start the preview server">
-    1. Install the Mintlify CLI: `npm i -g mint`
-    2. Navigate to your docs directory and run: `mint dev`
-    3. Open `http://localhost:3000` to see your docs live!
-    
-    <Tip>Your preview updates automatically as you edit files.</Tip>
-  </Accordion>
-</AccordionGroup>
+    Each page lists real community-contributed prompts alongside output examples.
+  </Step>
+  <Step title="Copy a prompt">
+    Find a case that matches your intended output. Copy the full prompt text from the code block. Longer prompts with detailed subject descriptions, lighting instructions, and negative prompts typically produce more consistent and higher-quality results.
+  </Step>
+  <Step title="Paste into GPT-Image-2 on Evolink and generate">
+    Return to Evolink, paste the prompt into the input field, and click generate. GPT-Image-2 will process the prompt and return an image, usually within a few seconds. Compare the output to the example shown in the gallery to understand how the model interpreted the prompt.
+  </Step>
+  <Step title="Iterate and customize">
+    Modify the prompt to suit your subject. Common adjustments include changing the subject's description, swapping the location or lighting setup, updating the aspect ratio parameter (e.g. `9:16`, `3:4`, `1:1`), or adding style tags like `cinematic`, `editorial`, or `vintage`. Re-run the prompt after each change to see the effect.
+  </Step>
+</Steps>
 
-### Step 2: Deploy your changes
-
-<AccordionGroup>
-  <Accordion icon="github" title="Install our GitHub app">
-    Install the Mintlify GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app).
-    
-    Our GitHub app automatically deploys your changes to your docs site, so you don't need to manage deployments yourself.
-</Accordion>
-<Accordion icon="palette" title="Update your site name and colors">
-    For a first change, let's update the name and colors of your docs site.
-
-    1. Open `docs.json` in your editor.
-    2. Change the `"name"` field to your project name.
-    3. Update the `"colors"` to match your brand.
-    4. Save and see your changes instantly at `http://localhost:3000`.
-
-    <Tip>Try changing the primary color to see an immediate difference!</Tip>
-  </Accordion>
-</AccordionGroup>
-
-### Step 3: Go live
-
-<Accordion icon="rocket" title="Publish your docs">
-  1. Commit and push your changes.
-  2. Your docs will update and be live in moments!
-</Accordion>
-
-## Next steps
-
-Now that you have your docs running, explore these key features:
-
-<CardGroup cols={2}>
-
-<Card title="Write Content" icon="pen-to-square" href="/essentials/markdown">
-  Learn MDX syntax and start writing your documentation.
-</Card>
-
-<Card title="Customize style" icon="palette" href="/essentials/settings">
-  Make your docs match your brand perfectly.
-</Card>
-
-<Card title="Add code examples" icon="square-code" href="/essentials/code">
-  Include syntax-highlighted code blocks.
-</Card>
-
-<Card title="API documentation" icon="code" href="/api-reference/introduction">
-  Auto-generate API docs from OpenAPI specs.
-</Card>
-
-</CardGroup>
+<Tip>
+  Start with shorter prompts before working up to complex ones. A prompt like "35mm film photography, cinematic portrait, natural window light" gives you a clear baseline. Once you understand how the model responds, layer in subject detail, lighting specifics, and negative prompts one section at a time.
+</Tip>
 
 <Note>
-  **Need help?** See our [full documentation](https://mintlify.com/docs) or join our [community](https://mintlify.com/community).
+  Aspect ratio is controlled inline in the prompt text, not through a separate setting. Append the ratio at the end of your prompt — for example, `9:16` for vertical mobile images, `3:4` for portrait prints, or `1:1` for square social media posts. Many prompts in this gallery include the ratio as part of the text; keep it when copying.
 </Note>
